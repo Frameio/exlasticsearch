@@ -15,7 +15,7 @@ response formatting and the like.
 ```elixir
 def deps do
   [
-    {:exlasticsearch, "~> 2.3.0"}
+    {:exlasticsearch, "~> 2.4.0"}
   ]
 end
 ```

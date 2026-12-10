@@ -1,7 +1,7 @@
 defmodule Exlasticsearch.MixProject do
   use Mix.Project
 
-  @version "2.3.0"
+  @version "2.4.0"
   @source_url "https://github.com/Frameio/exlasticsearch"
 
   def project do
@@ -33,7 +33,7 @@ defmodule Exlasticsearch.MixProject do
     [
       {:flow, "~> 1.0"},
       {:jason, "~> 1.4.0", optional: true},
-      {:elastix, "~> 0.10.0"},
+      {:elastix, "~> 0.11"},
       {:ecto, "~> 3.0"},
       {:scrivener_ecto, "~> 3.0"},
       {:decorator, "~> 1.2"},
